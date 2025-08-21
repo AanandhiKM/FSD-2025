@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .chat-container {
+    width: 400px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .chat-header {
+    padding: 10px;
+    background-color: #6200ea;
+    color: white;
+    text-align: center;
+    border-radius: 10px 10px 0 0;
+  }
+  
+  .chat-box {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+    border-bottom: 1px solid #ccc;
+  }
+  
+  .message {
+    margin: 10px 0;
+  }
+  
+  .professor-message {
+    text-align: right;
+    color: #6200ea;
+  }
+  
+  .student-message {
+    text-align: left;
+    color: #00796b;
+  }
+  
+  .chat-input-container {
+    display: flex;
+    border-radius: 0 0 10px 10px;
+  }
+  
+  #professorInput {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-right: none;
+    border-radius: 0 0 0 10px;
+  }
+  
+  #sendBtn {
+    padding: 10px;
+    background-color: #6200ea;
+    color: white;
+    border: none;
+    border-radius: 0 0 10px 0;
+    cursor: pointer;
+  }
+  
+  #sendBtn:hover {
+    background-color: #3700b3;
+  }
+  
